@@ -3,27 +3,35 @@
 1. Install cygwin from --> https://www.cygwin.com/
 2. Once cygwin has been installed, then lets install apt-cyg by the following commands within cygwin:
 
-`lynx -source rawgit.com/transcode-open/apt-cyg/master/apt-cyg > apt-cyg`
-`install apt-cyg /bin`
+```
+$ lynx -source rawgit.com/transcode-open/apt-cyg/master/apt-cyg > apt-cyg
+$ install apt-cyg /bin
+```
 
 3.Now that we can install easy any package from within cygwin, lets install the required dependencies for SML.
 * Git
-
-`$ apt-cyg install git`
+```
+$ apt-cyg install git
+```
 
 * make 
-
-`$ apt-cyg install make`
+```
+$ apt-cyg install make`
+```
 
 * gcc-core and gcc-cpp   
-`$ apt-cyg install gcc-core
-
- $ apt-cyg install gcc-g++`
+```
+$ apt-cyg install gcc-core
+$ apt-cyg install gcc-g++
+```
 
 * boost
-`$ apt-cyg install libboost-devel`
+```
+$ apt-cyg install libboost-devel
+```
 
 ##Optional Dependencies:
 * Doxygen
-
-`$ apt-cyg install doxygen`
+```
+$ apt-cyg install doxygen
+```
