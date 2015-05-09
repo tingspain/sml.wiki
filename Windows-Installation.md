@@ -14,11 +14,12 @@
 
 * gcc-core and gcc-cpp   
 `$ apt-cyg install gcc-core`
+
 `$ apt-cyg install gcc-g++`
 
 * boost
 `$ apt-cyg install libboost-devel`
 
-Optional Dependencies:
-* D## oxygen
+##Optional Dependencies:
+* Doxygen
 `$ apt-cyg install doxygen`
