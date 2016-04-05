@@ -4,7 +4,7 @@
 2. Once cygwin has been installed, then lets install apt-cyg by the following commands within cygwin:
 
 ```
-$ lynx -source rawgit.com/transcode-open/apt-cyg/master/apt-cyg > apt-cyg
+$ lynx -source https://github.com/tingspain/sml/blob/master/apt-cyg > apt-cyg
 $ install apt-cyg /bin
 ```
 
